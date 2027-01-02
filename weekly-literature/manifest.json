@@ -1,8 +1,14 @@
 {
   "version": 1,
   "feed_title": "每周文学深读推荐",
-  "updated": "2026-12-26",
+  "updated": "2027-01-02",
   "articles": [
+    {
+      "date": "2027-01-02",
+      "title": "一头猪为什么会被送上法庭？",
+      "path": "articles/一头猪为什么会被送上法庭？.md",
+      "sha": "28ee0edb39721b1226d161b9763dde5ce09fab71"
+    },
     {
       "date": "2026-12-26",
       "title": "间谍为什么总要背叛自己？",
